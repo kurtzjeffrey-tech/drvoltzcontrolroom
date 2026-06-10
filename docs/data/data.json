@@ -1,0 +1,780 @@
+{
+ "updated": "2026-06-10T15:51:12.589747+00:00",
+ "season": 2026,
+ "scoring": "PPR",
+ "sources": [
+  "FFC",
+  "ESPN",
+  "FantasyPros"
+ ],
+ "league_news": [
+  {
+   "headline": "Training camp dates announced for all 32 teams",
+   "description": "Rookies report first, with veterans following within the week.",
+   "published": "2026-06-10T15:51:12.589752+00:00",
+   "link": "https://www.espn.com/nfl/"
+  }
+ ],
+ "players": [
+  {
+   "name": "Ja'Marr Chase",
+   "pos": "WR",
+   "team": "CIN",
+   "age": 30,
+   "yrs": 1,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 1.0,
+    "ESPN": 3.3,
+    "FantasyPros": 1.0
+   },
+   "consensus": 1.8,
+   "headshots": [],
+   "news": [
+    {
+     "headline": "Ja'Marr Chase impresses in offseason program",
+     "description": "Coaches praised his conditioning and route work during OTAs.",
+     "published": "2026-06-10T15:51:12.589043+00:00",
+     "link": "https://www.espn.com/nfl/"
+    }
+   ],
+   "overall_rank": 1,
+   "pos_rank": 1
+  },
+  {
+   "name": "Bijan Robinson",
+   "pos": "RB",
+   "team": "ATL",
+   "age": 28,
+   "yrs": 6,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 2.3,
+    "ESPN": 4.6,
+    "FantasyPros": 2.2
+   },
+   "consensus": 3.0,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 2,
+   "pos_rank": 1
+  },
+  {
+   "name": "Justin Jefferson",
+   "pos": "WR",
+   "team": "MIN",
+   "age": 23,
+   "yrs": 3,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 3.8,
+    "ESPN": 5.5,
+    "FantasyPros": 7.5
+   },
+   "consensus": 5.6,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 3,
+   "pos_rank": 2
+  },
+  {
+   "name": "Saquon Barkley",
+   "pos": "RB",
+   "team": "PHI",
+   "age": 22,
+   "yrs": 3,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 9.3,
+    "ESPN": 6.7,
+    "FantasyPros": 9.3
+   },
+   "consensus": 8.4,
+   "headshots": [],
+   "news": [
+    {
+     "headline": "Saquon Barkley impresses in offseason program",
+     "description": "Coaches praised his conditioning and route work during OTAs.",
+     "published": "2026-06-10T15:51:12.589081+00:00",
+     "link": "https://www.espn.com/nfl/"
+    }
+   ],
+   "overall_rank": 4,
+   "pos_rank": 2
+  },
+  {
+   "name": "CeeDee Lamb",
+   "pos": "WR",
+   "team": "DAL",
+   "age": 23,
+   "yrs": 4,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 11.4,
+    "ESPN": 8.5,
+    "FantasyPros": 7.8
+   },
+   "consensus": 9.2,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 5,
+   "pos_rank": 3
+  },
+  {
+   "name": "Jahmyr Gibbs",
+   "pos": "RB",
+   "team": "DET",
+   "age": 25,
+   "yrs": 5,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 13.4,
+    "ESPN": 10.5,
+    "FantasyPros": 12.9
+   },
+   "consensus": 12.3,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 6,
+   "pos_rank": 3
+  },
+  {
+   "name": "Amon-Ra St. Brown",
+   "pos": "WR",
+   "team": "DET",
+   "age": 29,
+   "yrs": 8,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 14.6,
+    "ESPN": 13.8,
+    "FantasyPros": 14.1
+   },
+   "consensus": 14.2,
+   "headshots": [],
+   "news": [
+    {
+     "headline": "Amon-Ra St. Brown impresses in offseason program",
+     "description": "Coaches praised his conditioning and route work during OTAs.",
+     "published": "2026-06-10T15:51:12.589106+00:00",
+     "link": "https://www.espn.com/nfl/"
+    }
+   ],
+   "overall_rank": 7,
+   "pos_rank": 4
+  },
+  {
+   "name": "Puka Nacua",
+   "pos": "WR",
+   "team": "LAR",
+   "age": 26,
+   "yrs": 3,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 15.1,
+    "ESPN": 16.5,
+    "FantasyPros": 15.8
+   },
+   "consensus": 15.8,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 8,
+   "pos_rank": 5
+  },
+  {
+   "name": "Malik Nabers",
+   "pos": "WR",
+   "team": "NYG",
+   "age": 30,
+   "yrs": 7,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 19.7,
+    "ESPN": 17.4,
+    "FantasyPros": 19.1
+   },
+   "consensus": 18.7,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 9,
+   "pos_rank": 6
+  },
+  {
+   "name": "De'Von Achane",
+   "pos": "RB",
+   "team": "MIA",
+   "age": 23,
+   "yrs": 8,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 21.9,
+    "ESPN": 19.7,
+    "FantasyPros": 23.2
+   },
+   "consensus": 21.6,
+   "headshots": [],
+   "news": [
+    {
+     "headline": "De'Von Achane impresses in offseason program",
+     "description": "Coaches praised his conditioning and route work during OTAs.",
+     "published": "2026-06-10T15:51:12.589128+00:00",
+     "link": "https://www.espn.com/nfl/"
+    }
+   ],
+   "overall_rank": 10,
+   "pos_rank": 4
+  },
+  {
+   "name": "Nico Collins",
+   "pos": "WR",
+   "team": "HOU",
+   "age": 22,
+   "yrs": 1,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 23.0,
+    "ESPN": 20.0,
+    "FantasyPros": 21.7
+   },
+   "consensus": 21.6,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 11,
+   "pos_rank": 7
+  },
+  {
+   "name": "Brian Thomas Jr.",
+   "pos": "WR",
+   "team": "JAX",
+   "age": 27,
+   "yrs": 7,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 24.7,
+    "ESPN": 26.2,
+    "FantasyPros": 23.4
+   },
+   "consensus": 24.8,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 12,
+   "pos_rank": 8
+  },
+  {
+   "name": "Ashton Jeanty",
+   "pos": "RB",
+   "team": "LV",
+   "age": 29,
+   "yrs": 1,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 25.6,
+    "ESPN": 27.6,
+    "FantasyPros": 28.1
+   },
+   "consensus": 27.1,
+   "headshots": [],
+   "news": [
+    {
+     "headline": "Ashton Jeanty impresses in offseason program",
+     "description": "Coaches praised his conditioning and route work during OTAs.",
+     "published": "2026-06-10T15:51:12.589192+00:00",
+     "link": "https://www.espn.com/nfl/"
+    }
+   ],
+   "overall_rank": 13,
+   "pos_rank": 5
+  },
+  {
+   "name": "Christian McCaffrey",
+   "pos": "RB",
+   "team": "SF",
+   "age": 29,
+   "yrs": 4,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 27.7,
+    "ESPN": 27.5,
+    "FantasyPros": 29.2
+   },
+   "consensus": 28.1,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 14,
+   "pos_rank": 6
+  },
+  {
+   "name": "A.J. Brown",
+   "pos": "WR",
+   "team": "PHI",
+   "age": 25,
+   "yrs": 6,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 31.6,
+    "ESPN": 30.2,
+    "FantasyPros": 30.6
+   },
+   "consensus": 30.8,
+   "headshots": [],
+   "news": [
+    {
+     "headline": "A.J. Brown impresses in offseason program",
+     "description": "Coaches praised his conditioning and route work during OTAs.",
+     "published": "2026-06-10T15:51:12.589211+00:00",
+     "link": "https://www.espn.com/nfl/"
+    }
+   ],
+   "overall_rank": 15,
+   "pos_rank": 9
+  },
+  {
+   "name": "Drake London",
+   "pos": "WR",
+   "team": "ATL",
+   "age": 27,
+   "yrs": 2,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 31.9,
+    "ESPN": 29.2,
+    "FantasyPros": 32.1
+   },
+   "consensus": 31.1,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 16,
+   "pos_rank": 10
+  },
+  {
+   "name": "Josh Allen",
+   "pos": "QB",
+   "team": "BUF",
+   "age": 30,
+   "yrs": 4,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 34.9,
+    "ESPN": 31.0,
+    "FantasyPros": 32.8
+   },
+   "consensus": 32.9,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 17,
+   "pos_rank": 1
+  },
+  {
+   "name": "Brock Bowers",
+   "pos": "TE",
+   "team": "LV",
+   "age": 24,
+   "yrs": 3,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 36.9,
+    "ESPN": 36.1,
+    "FantasyPros": 35.4
+   },
+   "consensus": 36.1,
+   "headshots": [],
+   "news": [
+    {
+     "headline": "Brock Bowers impresses in offseason program",
+     "description": "Coaches praised his conditioning and route work during OTAs.",
+     "published": "2026-06-10T15:51:12.589228+00:00",
+     "link": "https://www.espn.com/nfl/"
+    }
+   ],
+   "overall_rank": 18,
+   "pos_rank": 1
+  },
+  {
+   "name": "Lamar Jackson",
+   "pos": "QB",
+   "team": "BAL",
+   "age": 28,
+   "yrs": 5,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 37.6,
+    "ESPN": 37.8,
+    "FantasyPros": 34.9
+   },
+   "consensus": 36.8,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 19,
+   "pos_rank": 2
+  },
+  {
+   "name": "Trey McBride",
+   "pos": "TE",
+   "team": "ARI",
+   "age": 26,
+   "yrs": 0,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 36.9,
+    "ESPN": 41.0,
+    "FantasyPros": 37.7
+   },
+   "consensus": 38.5,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 20,
+   "pos_rank": 2
+  },
+  {
+   "name": "Jayden Daniels",
+   "pos": "QB",
+   "team": "WAS",
+   "age": 24,
+   "yrs": 8,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 40.4,
+    "ESPN": 40.7,
+    "FantasyPros": 39.3
+   },
+   "consensus": 40.1,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 21,
+   "pos_rank": 3
+  },
+  {
+   "name": "Jonathan Taylor",
+   "pos": "RB",
+   "team": "IND",
+   "age": 25,
+   "yrs": 1,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 44.0,
+    "ESPN": 44.4,
+    "FantasyPros": 44.0
+   },
+   "consensus": 44.1,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 22,
+   "pos_rank": 7
+  },
+  {
+   "name": "Derrick Henry",
+   "pos": "RB",
+   "team": "BAL",
+   "age": 30,
+   "yrs": 6,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 44.5,
+    "ESPN": 44.9,
+    "FantasyPros": 43.5
+   },
+   "consensus": 44.3,
+   "headshots": [],
+   "news": [
+    {
+     "headline": "Derrick Henry impresses in offseason program",
+     "description": "Coaches praised his conditioning and route work during OTAs.",
+     "published": "2026-06-10T15:51:12.589277+00:00",
+     "link": "https://www.espn.com/nfl/"
+    }
+   ],
+   "overall_rank": 23,
+   "pos_rank": 8
+  },
+  {
+   "name": "Tyreek Hill",
+   "pos": "WR",
+   "team": "MIA",
+   "age": 23,
+   "yrs": 0,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 47.3,
+    "ESPN": 45.6,
+    "FantasyPros": 48.1
+   },
+   "consensus": 47.0,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 24,
+   "pos_rank": 11
+  },
+  {
+   "name": "Jalen Hurts",
+   "pos": "QB",
+   "team": "PHI",
+   "age": 27,
+   "yrs": 7,
+   "injury": {
+    "status": "Out",
+    "part": "Hamstring",
+    "notes": "Jalen was limited in practice this week.",
+    "updated": 1781106672589
+   },
+   "adp": {
+    "FFC": 48.9,
+    "ESPN": 49.4,
+    "FantasyPros": 49.9
+   },
+   "consensus": 49.4,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 25,
+   "pos_rank": 4
+  },
+  {
+   "name": "George Kittle",
+   "pos": "TE",
+   "team": "SF",
+   "age": 23,
+   "yrs": 3,
+   "injury": {
+    "status": "Questionable",
+    "part": "Hamstring",
+    "notes": "George was limited in practice this week.",
+    "updated": 1781106672589
+   },
+   "adp": {
+    "FFC": 48.8,
+    "ESPN": 50.9,
+    "FantasyPros": 49.2
+   },
+   "consensus": 49.6,
+   "headshots": [],
+   "news": [
+    {
+     "headline": "George Kittle impresses in offseason program",
+     "description": "Coaches praised his conditioning and route work during OTAs.",
+     "published": "2026-06-10T15:51:12.589400+00:00",
+     "link": "https://www.espn.com/nfl/"
+    }
+   ],
+   "overall_rank": 26,
+   "pos_rank": 3
+  },
+  {
+   "name": "Brandon Aubrey",
+   "pos": "K",
+   "team": "DAL",
+   "age": 24,
+   "yrs": 8,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 51.4,
+    "ESPN": 52.6,
+    "FantasyPros": 52.2
+   },
+   "consensus": 52.1,
+   "headshots": [],
+   "news": [
+    {
+     "headline": "Brandon Aubrey impresses in offseason program",
+     "description": "Coaches praised his conditioning and route work during OTAs.",
+     "published": "2026-06-10T15:51:12.589549+00:00",
+     "link": "https://www.espn.com/nfl/"
+    }
+   ],
+   "overall_rank": 27,
+   "pos_rank": 1
+  },
+  {
+   "name": "Justin Tucker",
+   "pos": "K",
+   "team": "BAL",
+   "age": 29,
+   "yrs": 4,
+   "injury": {
+    "status": "IR",
+    "part": "Hamstring",
+    "notes": "Justin was limited in practice this week.",
+    "updated": 1781106672589
+   },
+   "adp": {
+    "FFC": 53.3,
+    "ESPN": 54.0,
+    "FantasyPros": 51.4
+   },
+   "consensus": 52.9,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 28,
+   "pos_rank": 2
+  },
+  {
+   "name": "Ravens D/ST",
+   "pos": "DEF",
+   "team": "BAL",
+   "age": 30,
+   "yrs": 0,
+   "injury": {
+    "status": "Doubtful",
+    "part": "Hamstring",
+    "notes": "Ravens was limited in practice this week.",
+    "updated": 1781106672589
+   },
+   "adp": {
+    "FFC": 57.4,
+    "ESPN": 55.3,
+    "FantasyPros": 53.4
+   },
+   "consensus": 55.4,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 29,
+   "pos_rank": 1
+  },
+  {
+   "name": "Broncos D/ST",
+   "pos": "DEF",
+   "team": "DEN",
+   "age": 26,
+   "yrs": 8,
+   "injury": {
+    "status": null,
+    "part": null,
+    "notes": null,
+    "updated": null
+   },
+   "adp": {
+    "FFC": 57.5,
+    "ESPN": 59.2,
+    "FantasyPros": 56.5
+   },
+   "consensus": 57.7,
+   "headshots": [],
+   "news": [],
+   "overall_rank": 30,
+   "pos_rank": 2
+  }
+ ]
+}
